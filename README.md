@@ -24,4 +24,7 @@ I run 5 WordPress blogs (tech, gaming, security, finance, health) on **Vultr Clo
 월 $6 플랜 하나로 블로그 여러 개를 돌립니다. 서울 리전이라 국내 방문자 응답 속도가 좋아요.
 
 - 🖥 Vultr (Seoul region) → https://www.vultr.com/?ref=9488590
+  - Disclosure: This is a referral link. If you sign up and meet the qualifying spend requirement, I may receive a referral reward at no extra cost to you.
 - 📝 Blogs: m3ss.co.kr · nopickle.co.kr · 9romit.com · moneybull.co.kr · lifeedit.co.kr
+- 📘 Vultr Seoul VPS Guide (2026) — pricing, setup & billing pitfalls → https://github.com/kay504839-afk/vultr-seoul-vps-guide
+- 📄 Same guide on Gist → https://gist.github.com/kay504839-afk/d7c587c191850c07a9e00f5b9e179a80

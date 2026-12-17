@@ -28,3 +28,7 @@ I run 5 WordPress blogs (tech, gaming, security, finance, health) on **Vultr Clo
 - 📝 Blogs: m3ss.co.kr · nopickle.co.kr · 9romit.com · moneybull.co.kr · lifeedit.co.kr
 - 📘 Vultr Seoul VPS Guide (2026) — pricing, setup & billing pitfalls → https://github.com/kay504839-afk/vultr-seoul-vps-guide
 - 📄 Same guide on Gist → https://gist.github.com/kay504839-afk/d7c587c191850c07a9e00f5b9e179a80
+
+
+셀프호스팅 서버는 Vultr(서울 리전)를 씁니다. 아래 추천 링크로 신규 가입하면 최대 $300 크레딧(카드/PayPal 등록 필요, 30일 후 소멸)이 제공되고, 저에게도 추천 보상이 지급됩니다.
+https://www.vultr.com/?ref=9488590
